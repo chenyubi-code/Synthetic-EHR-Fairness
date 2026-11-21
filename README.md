@@ -4,6 +4,8 @@
 
 Code for training synthetic EHR generators and evaluating subgroup fidelity, downstream predictive performance, and privacy exposure using the methods in the accompanying manuscript.
 
+![Synthetic EHR subgroup fairness benchmark comparing real and generated records across phenotype gaps, prediction gaps, and privacy-risk parity.](synthetic-ehr-fairness-overview.png)
+
 [Workflow](#workflow) · [Repository structure](#repository-structure) · [Generation methods](#generation-methods) · [Evaluation metrics](#evaluation-metrics) · [Sensitivity analyses](#sensitivity-analyses) · [Getting started](#getting-started) · [Data access](#data-access)
 
 > This is a **code-only repository**. Patient records, generated cohorts, trained checkpoints, and cached results are not distributed here.
